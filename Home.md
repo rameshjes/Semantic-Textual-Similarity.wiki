@@ -9,6 +9,15 @@
 
 and so on.
 
+### Challenges: 
+
+* Ambiguity in sentences, as words can have more than one meaning. Example: Red Tape holds up New Bridge, here word "holds" can have two meanings; one is "to support" and other one is "to delay" 
+* Non-standard English in social media e.g @Messi , #neversaynever as models trained on standard English such as newspapers data.
+* Idioms have different meanings.
+* Segmentation issues.
+
+and so on.
+
 
 Welcome to the Semantic-Textual-Similarity wiki!
 
