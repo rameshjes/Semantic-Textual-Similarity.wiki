@@ -6,6 +6,7 @@
 * Summarization: Make the conclusion from the text.
 * Information Extraction: Given text, extract important information such as date, timing, etcetra from e-mail.
 * Automatic Grading of Essays and Short Answers: Given model answer and student's response, determine score of similarity.
+
 and so on.
 
 
