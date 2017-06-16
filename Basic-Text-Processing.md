@@ -32,8 +32,8 @@
 * * Type: An element of the vocabulary
 * * Token: An instance of that type in running text
 * * Example: They went to the San Francisco and enjoyed their vacations in the winter
-* ** Token: Tokenization considers "San Francisco" as two words.
-* ** Type: Can count "the" one time, "they" and "their" one word because of same lemma, and "San Francisco" as two words. 
+* * Token: Tokenization considers "San Francisco" as two words.
+* * Type: Can count "the" one time, "they" and "their" one word because of same lemma, and "San Francisco" as two words. 
 * **Issues in Tokenization**
 * "Germany's captial": Germany, Germanys, Germany's 
 * What're, I'm, isn't: What are, I am , is not 
