@@ -17,23 +17,23 @@
 
 * Before any natural language processing of a text, text has to be normalized.
 * At least three steps are applied to normalize the text:
-** '''Segmenting/tokenizing words from running text'''
-** '''Normalizing word formats'''
-** '''Segmenting sentences in running text''' 
+* * '''Segmenting/tokenizing words from running text'''
+* * '''Normalizing word formats'''
+* * '''Segmenting sentences in running text''' 
 
 #### Word Tokenization
 
 * It is a process of chopping the words from the given text document.
 * Tokens from the text do not contain the whitespace characters or may be punctuation characters.
 * Number of words in text? 
-** Example: "I wan- want to go ah university", how do we know what words to be counted? as "ah" is natural word 
-*** This is tricky for the speech processing
+* * Example: "I wan- want to go ah university", how do we know what words to be counted? as "ah" is natural word 
+* ** This is tricky for the speech processing
 * Words can be counted based on uniqueness as well as total number(no matter whether same word occur two times):
-**Type: An element of the vocabulary
-** Token: An instance of that type in running text
-** Example: They went to the San Francisco and enjoyed their vacations in the winter
-*** Token: Tokenization considers "San Francisco" as two words.
-*** Type: Can count "the" one time, "they" and "their" one word because of same lemma, and "San Francisco" as two words. 
+* *Type: An element of the vocabulary
+* * Token: An instance of that type in running text
+* * Example: They went to the San Francisco and enjoyed their vacations in the winter
+* ** Token: Tokenization considers "San Francisco" as two words.
+* ** Type: Can count "the" one time, "they" and "their" one word because of same lemma, and "San Francisco" as two words. 
 * Issues in Tokenization:
 * "Germany's captial": Germany, Germanys, Germany's 
 * What're, I'm, isn't: What are, I am , is not 
