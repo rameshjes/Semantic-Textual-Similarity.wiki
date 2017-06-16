@@ -56,11 +56,11 @@
 * *  * Example of lemmatized form of sentence like "They are reading detective stories" will be "They be read detective story"
 * *  * **Process of Lemmatization(How it is done?):**
 * * *  * Lemmatization considers complete morphological parsing of the word.
-* *** Morphology is a process of determining how words are built up from smaller meaning-bearing units known as morphemes.
-* *** Morphemes is divided into two classes:
-* **** **Stems:** It is central morpheme of the word, that provides main meaning to the word.
-* **** **Affixes:** It adds additional meanings of various kinds.
-* **** **Example:** Morphological parser takes a word like "cars" and parses it into morpheme "car" and another morpheme "-s", where "car" has "stems" class and "-s" has "Affixes" class.  
+* * *  * Morphology is a process of determining how words are built up from smaller meaning-bearing units known as morphemes.
+* * *  * Morphemes is divided into two classes:
+* * *  * *  **Stems:** It is central morpheme of the word, that provides main meaning to the word.
+* * *  * * **Affixes:** It adds additional meanings of various kinds.
+* * *  * * **Example:** Morphological parser takes a word like "cars" and parses it into morpheme "car" and another morpheme "-s", where "car" has "stems" class and "-s" has "Affixes" class.  
 * ** To deal with morphological variations in word forms, stemming algorithm known as '''Porter Stemmer''' is used.
 
 
