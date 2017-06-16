@@ -21,7 +21,7 @@
 * * **Normalizing word formats**
 * * **Segmenting sentences in running text** 
 
-#### Word Tokenization
+#### i. Word Tokenization
 
 * It is a process of chopping the words from the given text document.
 * Tokens from the text do not contain the whitespace characters or may be punctuation characters.
@@ -42,7 +42,7 @@
 * There is issue for tokenization in other languages such as Chinese and Japanese, where words do not have spaces.
 * However, there are many algorithms to resolve issues in Chinese such as Maximum matching(also called Greedy) that helps to segment the words.
 
-#### Normalizing word formats
+#### ii. Normalizing word formats
 
 * Normalization is a process to transform list of words/tokens in standard format.
 * This process makes task of performing other operations easier.
@@ -63,7 +63,7 @@
 * * *  * * **Example:** Morphological parser takes a word like "cars" and parses it into morpheme "car" and another morpheme "-s", where "car" has "stems" class and "-s" has "Affixes" class.  
 * * *  * To deal with morphological variations in word forms, stemming algorithm known as **Porter Stemmer** is used.
 
-#### Sentence Segmentation or Sentence Boundary Detection 
+#### iii. Sentence Segmentation or Sentence Boundary Detection 
 * It is a process of dividing the text into sentences.
 * Most useful signs for dividing the text into sentences are punctuation like periods, question marks, exclamation points.
 * However periods can denote the an abbreviation, decimal point or an email address but not end of the sentences.
@@ -72,6 +72,32 @@
 * * Rule-based
 * Using these methods, it can be determined that period is part of the word or is a sentence end marker.
 
-# References:
+### Summary
+
+#### How Text Normalization can help in Semantic Similarity
+
+* Firstly, sentence segmentation is performed on the text.
+* Secondly, word tokenization is performed on the tokenized sentences.
+* Thirdly, Text normalization(such as lemmatization, stemming, remove stopwords, convert characters to lowercase) is performed on the tokenized words.
+* * For the case of text normalization, it depends upon the application how you want to normalize them. For example, if one wants to compare keywords(words having some meaning), then stop words can be removed. 
+* * Lemmatizer and stemmers are used to convert inflected words into same form.
+* * Stemmers use algorithms to remove prefixes and suffixes, and result may not be a dictionary word 
+* * Lemmatizers use a corpus, and result is always a dictionary word. Moreover, lemmatizers need extra information about the part of speech of the word. Like, "Calling" can be either a verb or a noun(the calling)
+* * **When to use Lemmatizer and when to use Stemmer**
+* * * It depends upon application, if speed is important, then we should use stemmers, as lemmatizers have to search through corpus while stemmers do simple operations on a string.
+* * * In case, if you want to return dictionary words, then lemmatizers can be used.
+* Fourth step can be to compute similarity based on strings. 
+* **What we already have in Natural Language Processing Toolkit(NLTK)**
+
+* * From an implementation point of view, NLTK has already implemented porter stemmer algorithm for stemming, and WordNet coprus for lemmatizers. 
+* * NLTK has functions from word tokenizers, sentence tokenizers and list of stopwords in English.
+
+For the next task, I will compute distances between words, how similar two strings are, by using String-Based similarity approaches.
+
+### References:
+* Natural Language Processing with Java by Richard M.Reese
+* Speech and Language Processing by Daniel Jurafsky and James H. Martin
+* https://www.tm-town.com/blog/is-segmentation-solved-problem
 * http://esatjournals.net/ijret/2014v03/i01/IJRET20140301026.pdf
 * https://www.youtube.com/watch?v=hwDhO1GLb_4&index=2&list=PL6397E4B26D00A269
+* https://queryunderstanding.com/stemming-and-lemmatization-6c086742fe45
