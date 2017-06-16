@@ -51,7 +51,7 @@
 * * **Expand Abbreviations**
 * * **Remove Stopwords:** Most stopwords such as "the", "a", "of", "in", "on" do not have much meaning. Therefore, these words should be removed as it can save space in index and can make indexing process faster. On the other hand, there are some search engines which do not remove stopwords because they can be useful for some queries. For example, when exact match between two parts of text is performed then removal of stopwords can cause problem.
 * * **Lemmatization and Stemming:**
-* ** Lemmatization is the criteria of finding that two words have the same root, despite their surface differences.
+* ** * Lemmatization is the criteria of finding that two words have the same root, despite their surface differences.
 * ** **Example: ** Words like "am", "are", and "is" have same lemma "be". While words like "car" and "cars" shares same lemma "car"
 * ** Example of lemmatized form of sentence like "They are reading detective stories" will be "They be read detective story"
 * ** **Process of Lemmatization(How it is done?):**
