@@ -49,7 +49,7 @@
 * List of operations can be performed in normalization are:
 * * **Convert Characters to Lowercase:** This can simplify task for searching, but there are exceptions to convert all characters to lowercase. For example: "USA" for "United States of America" cannot be written as "usa".    
 * * **Expand Abbreviations**
-* * **Remove Stopwords: ** Most stopwords such as "the", "a", "of", "in", "on" do not have much meaning. Therefore, these words should be removed as it can save space in index and can make indexing process faster. On the other hand, there are some search engines which do not remove stopwords because they can be useful for some queries. For example, when exact match between two parts of text is performed then removal of stopwords can cause problem.
+* * **Remove Stopwords:** Most stopwords such as "the", "a", "of", "in", "on" do not have much meaning. Therefore, these words should be removed as it can save space in index and can make indexing process faster. On the other hand, there are some search engines which do not remove stopwords because they can be useful for some queries. For example, when exact match between two parts of text is performed then removal of stopwords can cause problem.
 * * **Lemmatization and Stemming:**
 * ** Lemmatization is the criteria of finding that two words have the same root, despite their surface differences.
 * ** **Example: ** Words like "am", "are", and "is" have same lemma "be". While words like "car" and "cars" shares same lemma "car"
