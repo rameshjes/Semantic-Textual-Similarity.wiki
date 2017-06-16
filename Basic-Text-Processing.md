@@ -61,8 +61,16 @@
 * * *  * *  **Stems:** It is central morpheme of the word, that provides main meaning to the word.
 * * *  * * **Affixes:** It adds additional meanings of various kinds.
 * * *  * * **Example:** Morphological parser takes a word like "cars" and parses it into morpheme "car" and another morpheme "-s", where "car" has "stems" class and "-s" has "Affixes" class.  
-* ** To deal with morphological variations in word forms, stemming algorithm known as '''Porter Stemmer''' is used.
+* * *  * To deal with morphological variations in word forms, stemming algorithm known as **Porter Stemmer** is used.
 
+#### Sentence Segmentation or Sentence Boundary Detection 
+* It is a process of dividing the text into sentences.
+* Most useful signs for dividing the text into sentences are punctuation like periods, question marks, exclamation points.
+* However periods can denote the an abbreviation, decimal point or an email address but not end of the sentences.
+* Sentence tokenization methods tools use one of the following methods:
+* * Machine learning (unsupervised and supervised)
+* * Rule-based
+* Using these methods, it can be determined that period is part of the word or is a sentence end marker.
 
 # References:
 * http://esatjournals.net/ijret/2014v03/i01/IJRET20140301026.pdf
