@@ -2,15 +2,15 @@
 
 * It is formal language to specify text strings.
 * It is useful to search the words in the text.
-* * It is a set of characters that specify a pattern, to get particular words from the text.
-* ** Example: To find "the" or "The" from the text, this pattern is used : [^a-zA-Z][tT]he[^a-zA-Z] 
-* * In NLP, Regexps is useful in many tasks such as: information extraction, speech recognition etcetra. 
-* * Regexps is used in NLP:
-* ** To verify data fields e.g: emails, passwords, URLs.
-* ** To filter the text e.g: spam detection, or filter the specific URLs.
-* ** Identify particular strings from the text.
-* * For many difficult tasks, machine learning classifiers are used:
-* ** Where regular expressions are used as features for classifiers.
+* It is a set of characters that specify a pattern, to get particular words from the text.
+* * Example: To find "the" or "The" from the text, this pattern is used : [^a-zA-Z][tT]he[^a-zA-Z] 
+* In NLP, Regexps is useful in many tasks such as: information extraction, speech recognition etcetra. 
+* Regexps is used in NLP:
+* * To verify data fields e.g: emails, passwords, URLs.
+* * To filter the text e.g: spam detection, or filter the specific URLs.
+* * Identify particular strings from the text.
+* For many difficult tasks, machine learning classifiers are used:
+* * Where regular expressions are used as features for classifiers.
 -----
 
 ### Text Normalization
