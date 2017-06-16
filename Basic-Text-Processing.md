@@ -1,7 +1,7 @@
 ### Regular Expressions 
 
-* * It is formal language to specify text strings.
-* * It is useful to search the words in the text.
+* It is formal language to specify text strings.
+* It is useful to search the words in the text.
 * * It is a set of characters that specify a pattern, to get particular words from the text.
 * ** Example: To find "the" or "The" from the text, this pattern is used : [^a-zA-Z][tT]he[^a-zA-Z] 
 * * In NLP, Regexps is useful in many tasks such as: information extraction, speech recognition etcetra. 
