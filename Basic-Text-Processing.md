@@ -17,9 +17,9 @@
 
 * Before any natural language processing of a text, text has to be normalized.
 * At least three steps are applied to normalize the text:
-* * **'''Segmenting/tokenizing words from running text'''**
-* * **'''Normalizing word formats'''**
-* * **'''Segmenting sentences in running text'''** 
+* * **Segmenting/tokenizing words from running text**
+* * **Normalizing word formats**
+* * **Segmenting sentences in running text** 
 
 #### Word Tokenization
 
