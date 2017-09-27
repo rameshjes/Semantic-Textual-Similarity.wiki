@@ -2,10 +2,28 @@
 * Also known as **POS**, **word classes** or **syntactic categories**
 ### Why Parts-of-Speech?
 * POS are helpful as they provide **information** about a **word** and **its neighbours**
-* For example, if a word is **noun** then it tells about **neighboring words** as **nouns** are **preceded** by **adjectives** and **determiners**. Or, if a word is **verb** then its **verbs** are **preceded** by nouns
+* For example, if a word is **noun** then it tells about **neighboring words** as **nouns** are **preceded** by **adjectives** and **determiners(articles are sub-type)**. Or, if a word is **verb** then its **verbs** are **preceded** by nouns
 * Also gives **information** about the **syntactic structure** around the word as **nouns** are generally **part of noun phrases**
 * * **Syntactic structure:** "Principles by which words are used in phrases and sentences to construct meaningful combinations"(ref: http://www.thefreedictionary.com/Syntactic+structure)
 * * Therefore **parts-of-speech** are one of the **important component** of **syntactic parsing**
 * Apart from this, POS are also useful for finding **named entities** such as people or locations in the given text
 * Also Useful for **text-to-speech** (how to pronounce "lead"?)
 * * "lead" pronunciation is different for **noun** and **verb**
+### Word Classes
+* POS are divided into two categories:
+* * **Closed class**
+* * * Called **closed class** because they have relatively **fixed membership**
+* * * Determiners(articles are sub-type): a, an, the, this, that, etc.
+* * * Pronouns: she, he, it, they, etc
+* * * Prepositions: on, under, over, etc
+* * * Conjunctions: and, or, etc
+* * * Auxiliary verbs: can, could, might, are, is, etc
+* * * Particles: up, down, on, off, by, etc
+* * * Numerals: one, two, three, first, second, third
+* * * Interjection: oh, hey, alas, uh, etc
+* * * **New prepositions, determiners and pronouns** are **not invented** unlike new nouns and verbs
+* * * Also called **function words** such as: it, and, of, that occur frequently and have structuring uses in grammar 
+* * **Open class**
+* * * Called open class because **everyday new members** are being **introduced**
+* * * Nouns, Verbs, Adjectives, Adverbs
+* * * Nouns like **iPhone**, **Samsung** or **verbs** like **to fax** are created
