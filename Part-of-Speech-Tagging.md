@@ -42,6 +42,17 @@
 * **Input** to a tagging algorithm is a **sequence of words and a tagset**, and the output is a **sequence of tags(single best tag for each word)**
 * Tagging is a **disambiguation** task; words are ambiguous as it is possible for the word to have more than one part-of-speech tag, while target is find the suitable tag according to the situation
 * * For example: Word "book" can be a verb(book that flight) or a noun(hand me that book please)
-* **Challenge** is to resolve these ambiguities, and choose the suitable tag as per context.   
+* **Challenge** is to resolve these ambiguities, and choose the suitable tag as per context.
 
+### POS Performance
+* Performance is determined with the help of **accuracy(what percent of tags algorithm gets right)**
+* Current POS taggers get around 97% accuracy
+* But baseline POS taggers have 90% accuracy
+* * Baseline works:
+* * * Tag every word with its most common tag in the training data
+* * * Tag unknown/new word as nouns
+     
+* Algorithms for POS tagging:
+* * **Hidden Markov Model**
+* * **
 
