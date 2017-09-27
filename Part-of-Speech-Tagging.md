@@ -1,5 +1,6 @@
 # Parts-of-Speech
 * Also known as **POS**, **word classes** or **syntactic categories**
+* Procedure of determining part-of-speech tagger to each word present in a sentence
 ### Why Parts-of-Speech?
 * POS are helpful as they provide **information** about a **word** and **its neighbours**
 * For example, if a word is **noun** then it tells about **neighboring words** as **nouns** are **preceded** by **adjectives** and **determiners(articles are sub-type)**. Or, if a word is **verb** then its **verbs** are **preceded** by nouns
@@ -34,3 +35,8 @@
 
 ![Penn_Treebank](https://github.com/rameshjesswani/Semantic-Textual-Similarity/blob/master/nlp_basics/Penn_Treebank.png)
 * Image taken from Speech and Language Processing. Daniel Jurafsky & James H. Martin
+
+### Part-of-Speech Tagging
+
+
+
