@@ -27,3 +27,7 @@
 * * * Called open class because **everyday new members** are being **introduced**
 * * * Nouns, Verbs, Adjectives, Adverbs
 * * * Nouns like **iPhone**, **Samsung** or **verbs** like **to fax** are created
+
+### Penn Treebank Part-of-Speech Tagset
+* **Modern language processing** on English use **Penn Treebank tagset** it has **45 POS tags**
+* Used on variety of corpora such as **Brown corpus, Wall Street Journal corpus**, etc.
