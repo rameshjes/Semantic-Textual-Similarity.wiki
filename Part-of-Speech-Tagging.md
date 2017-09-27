@@ -31,4 +31,6 @@
 ### Penn Treebank Part-of-Speech Tagset
 * **Modern language processing** on English use **Penn Treebank tagset** it has **45 POS tags**
 * Used on variety of corpora such as **Brown corpus, Wall Street Journal corpus**, etc.
+
 ![Penn_Treebank](https://github.com/rameshjesswani/Semantic-Textual-Similarity/blob/master/nlp_basics/Penn_Treebank.png)
+* Image taken from Speech and Language Processing. Daniel Jurafsky & James H. Martin
