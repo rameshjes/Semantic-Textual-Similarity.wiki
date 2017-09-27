@@ -51,8 +51,12 @@
 * * Baseline works:
 * * * Tag every word with its most common tag in the training data
 * * * Tag unknown/new word as nouns
+
+### Source of Information for POS
+* First, knowledge of neighboring words
      
-* Algorithms for POS tagging:
+
+### Algorithms for POS tagging
 * * **Hidden Markov Model**
 * * **
 
