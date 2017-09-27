@@ -37,6 +37,11 @@
 * Image taken from Speech and Language Processing. Daniel Jurafsky & James H. Martin
 
 ### Part-of-Speech Tagging
-
+* Since tags are also applied to punctuation such as comma, left quote, right quote, colon(:), etc
+* Therefore, **word tokenization** is performed on the given sentence
+* **Input** to a tagging algorithm is a **sequence of words and a tagset**, and the output is a **sequence of tags(single best tag for each word)**
+* Tagging is a **disambiguation** task; words are ambiguous as it is possible for the word to have more than one part-of-speech tag, while target is find the suitable tag according to the situation
+* * For example: Word "book" can be a verb(book that flight) or a noun(hand me that book please)
+* **Challenge** is to resolve these ambiguities, and choose the suitable tag as per context.   
 
 
