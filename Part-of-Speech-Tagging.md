@@ -1,6 +1,9 @@
 # Parts-of-Speech
 * Also known as **POS**, **word classes** or **syntactic categories**
 * Procedure of determining part-of-speech tagger to each word present in a sentence
+* POS tagging also called as **sequence labeling problem** because task is map a sentence x1, x2,...,xn to a  
+ tag sequence y1, y2, ..., yn
+ 
 ### Why Parts-of-Speech?
 * POS are helpful as they provide **information** about a **word** and **its neighbours**
 * For example, if a word is **noun** then it tells about **neighboring words** as **nouns** are **preceded** by **adjectives** and **determiners(articles are sub-type)**. Or, if a word is **verb** then its **verbs** are **preceded** by nouns
@@ -53,21 +56,40 @@
 * * * Tag unknown/new word as nouns
 
 ### Source of Information for POS
+---
 * First, **knowledge of neighboring words** is very important for POS tagging
 * * Bill saw that man yesterday
 * * NNP  NN   DT   NN   NN
-* * VB   VB(D) IN  VB   NN
-* * Here, we have lot of tagging ambiguity, like if "Bill" is proper noun or verb, "saw" is proper noun or verb and so on
+* * VB   VB(D) IN  VB   NNImportant
+* * Here, we have lot of **tagging ambiguity**, like if "Bill" is proper noun or verb, "saw" is proper noun or verb and so on
 * Another **important evidence** of information for POS is the **knowledge of word probabilities**
-* * Like **man**is rarely used as a verb, so without looking to context of sentence we can assign the POS tags
+* * Like **man** is rarely used as a verb, so without looking to context of sentence we can assign the POS tags
 * These both sources of evidence are also useful for assigning POS tags to each word
 
+#### POS Can be Improved by taking more Features from Words
+* If we take more features from words, we can perform well:
+* * Word   the: the-> DT (like "the" has always POS tag DT) 
+* * Prefixes  unbelievable: un -> JJ(if we know prefixes of word, then they are mostly adjectives(JJ) )
+* * Suffixes  slowly: -ly -> RB(knowing suffixes of word ending with -ly, they they are mostly adverbs(RB) )
+* * Capitalization  Pacific: P capital -> NNP(If first word is capital, then most probably it is proper noun)
+* * Word shapes    40-year: d-x(digital followed by sequence) -> JJ(adjective) 
+* So, **Maxtent POS Tagger** is constructed based on taking individual features associated with words, and its accuracy is:
+* * Maxent P(t|w) 93.7% overall/82.6% unknown words
 
+#### Rough Accuracy of POS Taggers Models
+
+* **Baseline tagger(Works on most frequent tags)** gives accuracy of **~90% overall/~50% unknown words**
+* **Trigram Hidden Markov Model(HMM)** gives accuracy of **~95% overall/~55% unknown**
+* **Maxent P( t(tag)|w(word) )** gives accuracy of **93.7% overall/82.6% unknown words**. It uses word features to assign POS tags.
+* **Trigrams'n'Tags(HMM+)** gives accuracy of **96.2% overall/86.0% unknown words**. This model extends idea of extracting word features with hidden markov model and it gets more accuracy. Furthermore, this model is efficient and is trainable on different languages and on any tagset. 
+* **Maximum Entropy Markov Models(MEMM)** tagger gives accuracy of **96.9% / 86.9%**
+* **Bidirectional dependencies** gives accuracy of **97.2% / 90.0%**
+   
+### Algorithms for POS tagging
+* * **Hidden Markov Model**
 
  
      
 
-### Algorithms for POS tagging
-* * **Hidden Markov Model**
 * * **
 
