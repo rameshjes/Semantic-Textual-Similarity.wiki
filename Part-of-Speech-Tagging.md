@@ -79,17 +79,14 @@
 #### Rough Accuracy of POS Taggers Models
 
 * **Baseline tagger(Works on most frequent tags)** gives accuracy of **~90% overall/~50% unknown words**
-* **Trigram Hidden Markov Model(HMM)** gives accuracy of **~95% overall/~55% unknown**
 * **Maxent P( t(tag)|w(word) )** gives accuracy of **93.7% overall/82.6% unknown words**. It uses word features to assign POS tags.
-* **Trigrams'n'Tags(HMM+)** gives accuracy of **96.2% overall/86.0% unknown words**. This model extends idea of extracting word features with hidden markov model and it gets more accuracy. Furthermore, this model is efficient and is trainable on different languages and on any tagset. 
+* **Trigrams'n'Tags(HMM+)** gives accuracy of **96.2% overall/86.0% unknown words**: 
+* * * This model extends idea of **extracting word features with hidden Markov model** and it gets more accuracy.
+* * * It considers **another feature** called **wider tag context**
+* * * It uses **history to predict the word tag**; probability of a **current tag depend** on the **two previous tags** in the sentence 
+* * * It uses **Vitrebi** algorithm to find the most likely tag sequence
+* * * To get POS tags of **unknown words**, it uses **suffixes** of words such as **words ending with -s** are likely to be **plural nouns**, or **words ending with -able** are considered as **adjectives**. 
+* * * Furthermore, this model is efficient and is trainable on different languages and on any tagset. 
 * **Maximum Entropy Markov Models(MEMM)** tagger gives accuracy of **96.9% / 86.9%**
 * **Bidirectional dependencies** gives accuracy of **97.2% / 90.0%**
-   
-### Algorithms for POS tagging
-* * **Hidden Markov Model**
-
  
-     
-
-* * **
-
