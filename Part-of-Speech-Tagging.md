@@ -53,7 +53,18 @@
 * * * Tag unknown/new word as nouns
 
 ### Source of Information for POS
-* First, knowledge of neighboring words
+* First, **knowledge of neighboring words** is very important for POS tagging
+* * Bill saw that man yesterday
+* * NNP  NN   DT   NN   NN
+* * VB   VB(D) IN  VB   NN
+* * Here, we have lot of tagging ambiguity, like if "Bill" is proper noun or verb, "saw" is proper noun or verb and so on
+* Another **important evidence** of information for POS is the **knowledge of word probabilities**
+* * Like **man**is rarely used as a verb, so without looking to context of sentence we can assign the POS tags
+* These both sources of evidence are also useful for assigning POS tags to each word
+
+
+
+ 
      
 
 ### Algorithms for POS tagging
