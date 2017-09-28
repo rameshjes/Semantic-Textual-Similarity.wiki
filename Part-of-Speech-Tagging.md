@@ -87,6 +87,14 @@
 * * * It uses **Vitrebi** algorithm to find the most likely tag sequence
 * * * To get POS tags of **unknown words**, it uses **suffixes** of words such as **words ending with -s** are likely to be **plural nouns**, or **words ending with -able** are considered as **adjectives**. 
 * * * Furthermore, this model is efficient and is trainable on different languages and on any tagset. 
-* **Maximum Entropy Markov Models(MEMM)** tagger gives accuracy of **96.9% / 86.9%**
-* **Bidirectional dependencies** gives accuracy of **97.2% / 90.0%**
- 
+* **Maximum Entropy Markov Models(MEMM)** tagger gives accuracy of **96.9% / 86.9%**:
+* * It uses **more features** to assign the POS of words as shown in figure:
+
+![MEMM_POS](https://github.com/rameshjesswani/Semantic-Textual-Similarity/blob/master/nlp_basics/MEMM_POS.png)
+* * Image taken from Speech and Language Processing. Daniel Jurafsky & James H. Martin
+* **Bidirectional dependencies** gives accuracy of **97.2% / 90.0%**:
+* * * **Problem** with **MEMM and HMM models** is that they **run from left-to-right**
+* * *  Therefore, **results** might become **better** if decision about **tag of word wi**, can also use **information** from **future tags** t(i+1) and t(i+2)
+* * * **Stanford tagger** uses a **bidirectional version** of **Maximum Entropy Markov Models(MEMM)**
+* * * Any **tagger model** can be **converted** into **bidirectional version** by using **multiple passes**. In other words, tagger can be run twice, once left-to-right and once right-to-left.
+* * * **Greedy decoding** is used for each word to **choose tag with highest score** from right-to-left and left-to-right classifier
