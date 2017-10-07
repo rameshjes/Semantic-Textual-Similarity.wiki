@@ -1,8 +1,7 @@
 # Parts-of-Speech
 * Also known as **POS**, **word classes** or **syntactic categories**
 * Procedure of determining part-of-speech tagger to each word present in a sentence
-* POS tagging also called as **sequence labeling problem** because task is map a sentence x1, x2,...,xn to a  
- tag sequence y1, y2, ..., yn
+* POS tagging also called as **sequence labeling problem** because task is map a sentence x1, x2,...,xn to a  tag sequence y1, y2, ..., yn
  
 ### Why Parts-of-Speech?
 * POS are helpful as they provide **information** about a **word** and **its neighbours**
