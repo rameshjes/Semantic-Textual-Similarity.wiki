@@ -40,5 +40,7 @@ Denver
 # Reference
 
 [1] https://www.khanacademy.org/humanities/grammar/introduction-to-grammar
+
 [2] https://softwareengineering.stackexchange.com/questions/253454/what-does-context-free-mean-in-the-term-context-free-grammar
+
 [3] http://www.really-learn-english.com/english-noun-phrases.html
