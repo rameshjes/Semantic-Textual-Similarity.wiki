@@ -16,3 +16,4 @@
 
 * **Example:**
 * * If ORGANIZATION "Yahoo" is written as "yahoo" then it is not assigned entity as "ORGANIZATION" by stanford named entity tagger.
+* * However, this will be further solved by align Nouns module.
