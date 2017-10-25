@@ -1,6 +1,6 @@
 # Named Entities
 
-* Aligns words that have named entity tag one of these: 'PERSON', 'ORGANIZATION', 'LOCATION'
+* Align words that have named entity tag one of these: 'PERSON', 'ORGANIZATION', 'LOCATION'
 * Check for acronym only if word has tag one of these: 'PERSON', 'ORGANIZATION', 'LOCATION'
  
 * **Examples:**
