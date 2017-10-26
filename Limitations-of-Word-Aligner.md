@@ -20,4 +20,8 @@
 * Words that includes 'Inc.' are considered in 'Organization' tag.
 
 * Since named entities always starts with capital letter therefore if names are started without capital letter, they are not recognized by Named Entity Recognizer.
- 
+
+* For alignment of acronyms, this module first search for all capital letters in word which shows word is acronym, then It compares every letter of acronym word, with words present in other sentence. 
+* **Example:**
+* * If acronym is 'UAE' and another sentence has word 'United Arab Emirates' then module take first letter of acronym i.e 'U' checks whether there is word('United Arab Emirates') starting with 'U' in another sentence, then take another letter 'A' from acronym and finds whether second word('Arab') starts with  'A' and so on. 
+* * This approach fails if acronym is 'USA' and another sentence has word 'United States of America'.    
