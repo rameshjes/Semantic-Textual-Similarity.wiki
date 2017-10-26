@@ -17,3 +17,6 @@
 * **Example:**
 * * If ORGANIZATION "Yahoo" is written as "yahoo" then it is not assigned entity as "ORGANIZATION" by stanford named entity tagger.
 * * However, this will be further solved by align Nouns module.
+
+* Since named entities always starts with capital letter therefore if names are started without capital letter, they are not recognized by Named Entity Recognizer.
+ 
