@@ -26,6 +26,12 @@
 * * If acronym is 'UAE' and another sentence has word 'United Arab Emirates' then module take first letter of acronym i.e 'U' checks whether there is word('United Arab Emirates') starting with 'U' in another sentence, then take another letter 'A' from acronym and finds whether second word('Arab') starts with  'A' and so on. 
 * * This approach fails if acronym is 'USA' and another sentence has word 'United States of America'.
 
+* **Example:**
+* * sentence1 = Artificial Intelligence is part of Computer Science
+* * sentence2 = CS is field of Information Technology that includes programming languages
+* * Returns [ ]
+* * Fails here because Named Entity tag of Computer Science does not come in category of 'ORGANIZATION', 'PERSON', and 'LOCATION'
+
 # Align Nouns
 
 * This module is introduced to align nouns,that are not aligned by Named Entity module. 
