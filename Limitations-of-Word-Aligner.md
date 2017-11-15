@@ -40,3 +40,17 @@
 * * sentence2 = "Rubanraj and ramesh are doing their research and development project"
 * * Aligned Named Entities fails here, because it consider 'PERSON' tag only when name starts with 'capital' letter. Therefore, align noun returns: 
 * * *  ['Ramesh', 'ramesh'], ['rubanraj', 'Rubanraj']    
+
+# Tokenization Issue
+
+* Example:
+* * sentence1 = "I am going to university. What about you?"
+* * When I perform sentence tokenization by using: sent_tokenize("I am going to school. what about you?")
+* * Returns 2 tokenized sentences : ['I am going to school.', 'what about you?']
+* * But, problem is when I write same sentence as "I am going to university.What about you?" (here no space after period),
+* * When I perform sentence tokenization by using: sent_tokenize("I am going to school.what about you?")
+* * It consider as one sentence, because tokenizer consider it as abbreviations
+* * Returns 1 tokenized sentence as: ['I am going to school.what about you?']
+
+* Same issue with word tokenization also
+* * This can also cause problems and code might break due to this reason(as tested in align hyphenated words for textual neighborhood)
