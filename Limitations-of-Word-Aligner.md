@@ -56,3 +56,11 @@
 * * This can also cause problems and code might break due to this reason(as tested in align hyphenated words for textual neighborhood)
 
 ### Sultan's Dependency Parser is old(2006 may be), that is why current output of dependency parser does not match with his output
+
+### Stanford lemmatizer and NLTK lemmatizer sometimes give different results, therefore may be in final alignments output is not exactly equal to Sultan's word aligner 
+
+* * Example: "Please bring me cup of coffee"
+* * Stanford lemmatize result: "Please bring **I** cup of coffee"
+* * NLTK lemmatize result: "Please bring **me** coffee"
+* * Therefore, sultan's output aligns [I, me], [coffee, coffee]
+* * While, nltk output aligns returns [coffee, coffee] 
