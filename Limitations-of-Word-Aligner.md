@@ -54,3 +54,5 @@
 
 * Same issue with word tokenization also
 * * This can also cause problems and code might break due to this reason(as tested in align hyphenated words for textual neighborhood)
+
+### Sultan's Dependency Parser is old(2006 may be), that is why current output of dependency parser does not match with his output
