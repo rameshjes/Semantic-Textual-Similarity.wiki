@@ -55,6 +55,18 @@
 * Same issue with word tokenization also
 * * This can also cause problems and code might break due to this reason(as tested in align hyphenated words for textual neighborhood)
 
+
+* Example: ("infix expressions are converted to postfix, (i.e, 3+2 is changed to 32+)"
+* Tokenization result: 
+* * ['infix', 'expressions', 'are', 'converted', 'to', 'postfix', ',', '(', 'i.e', ',', '3+2', 'is', 'changed', 'to', '32+', ')']
+* * Numbers are not correctly tokenized. 
+
+* * When we tokenize same example as:
+* * ("infix expressions are converted to postfix, (i.e, 3 + 2 is changed to 32 +)")
+* * Result is:
+* * ['infix', 'expressions', 'are', 'converted', 'to', 'postfix', ',', '(', 'i.e', ',', '3', '+', '2', 'is', 'changed', 'to', '32', '+', ')']
+* * So, may be we have to modify the spacing between digits
+
 ### Sultan's Dependency Parser is old(2006 may be), that is why current output of dependency parser does not match with his output
 
 ### Stanford lemmatizer and NLTK lemmatizer sometimes give different results, therefore may be in final alignments output is not exactly equal to Sultan's word aligner 
