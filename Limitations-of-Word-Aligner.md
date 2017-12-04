@@ -76,3 +76,13 @@
 * * NLTK lemmatize result: "Please bring **me** coffee"
 * * Therefore, sultan's output aligns [I, me], [coffee, coffee]
 * * While, nltk output aligns returns [coffee, coffee] 
+
+* * Furthermore, word tokenization also differs for both libraries.
+
+### Final Word Alignment 
+
+* * Student Answer: "as many as wanted/needed."
+* * Teacher Answer: "Unlimited number."
+* * Word alignment:  [ ['.', '.'], ['many', 'number'] ] 
+* * Need to check score, for that and also word embedding.
+ 
