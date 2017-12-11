@@ -42,7 +42,7 @@
 * * *  ['Ramesh', 'ramesh'], ['rubanraj', 'Rubanraj']    
 
 # Tokenization Issue
-
+### Using NLTK and Spacy
 * Example:
 * * sentence1 = "I am going to university. What about you?"
 * * When I perform sentence tokenization by using: sent_tokenize("I am going to school. what about you?")
@@ -51,11 +51,10 @@
 * * When I perform sentence tokenization by using: sent_tokenize("I am going to school.what about you?")
 * * It consider as one sentence, because tokenizer consider it as abbreviations
 * * Returns 1 tokenized sentence as: ['I am going to school.what about you?']
+* * However, **Spacy** tokenizes correctly when given same sentence.
 
 * Same issue with word tokenization also
 * * This can also cause problems and code might break due to this reason(as tested in align hyphenated words for textual neighborhood)
-
-
 * Example: ("infix expressions are converted to postfix, (i.e, 3+2 is changed to 32+)"
 * Tokenization result: 
 * * ['infix', 'expressions', 'are', 'converted', 'to', 'postfix', ',', '(', 'i.e', ',', '3+2', 'is', 'changed', 'to', '32+', ')']
